@@ -1,0 +1,43 @@
+.download-popup {
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(60,70,130,0.09);
+  padding: 14px 30px 14px 16px;
+  display: flex;
+  align-items: center;
+  min-width: 310px;
+  z-index: 999;
+}
+.popup-left-bar {
+  width: 7px;
+  height: 50px;
+  background: #19af19;
+  border-radius: 8px 0 0 8px;
+  margin-right: 18px;
+}
+.popup-icon {
+  font-size: 1.18rem;
+  margin-right: 16px;
+  color: #19af19;
+}
+.popup-title {
+  font-weight: 600;
+  color: #19af19;
+  font-size: 1.09rem;
+}
+.popup-desc {
+  color: #7f7f7f;
+  font-size: 0.99rem;
+}
+.popup-close {
+  margin-left: 24px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: #aaa;
+  cursor: pointer;
+}

@@ -1,0 +1,215 @@
+/* Light blue header section behind heading and search bar */
+.header-section {
+  background-color: #e7f0fd;
+  padding: 40px 20px 60px 20px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.header-section h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #111;
+}
+
+.header-section p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 32px;
+}
+
+/* Search section card style */
+.search-section {
+  margin: auto;
+  padding: 28px 34px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 36px rgb(0 0 0 / 0.11);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  max-width: 720px;
+  min-width: 390px;
+}
+
+.search-input {
+  padding: 14px 18px;
+  border: 1px solid #e2e6ea;
+  border-radius: 8px;
+  width: 160px;
+  font-size: 1rem;
+}
+
+.search-input[type="date"] {
+  min-width: 180px;
+}
+
+.search-button {
+  background: #0b5ed7;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 14px 24px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-button:hover {
+  background: #084298;
+}
+
+/* The rest existing styles for home container and trip cards */
+.home-container {
+  max-width: 980px;
+  margin: 0 auto 3rem auto;
+  padding: 0 1rem;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+p {
+  margin-top: 0;
+  color: #555;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 1.5rem;
+  margin-bottom: 0.3rem;
+  text-align: center;       
+}
+
+.subheading {
+  color: #666;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+   text-align: center;            
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.trip-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.trip-card {
+  background: white;
+  box-shadow: 0 2px 15px rgb(0 0 0 / 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.trip-image-container {
+  position: relative;
+  height: 150px;
+  overflow: hidden;
+}
+
+.trip-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  padding: 0.25rem 0.6rem;
+  color: white;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge.popular {
+  left: 10px;
+  background-color: #dc3545;
+}
+
+.badge.discount {
+  right: 10px;
+  background-color: #198754;
+}
+
+.trip-info {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.ratings {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #ffc107;
+  margin-bottom: 0.5rem;
+}
+
+.trip-route {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+
+.trip-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 0.3rem;
+}
+
+.trip-date {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 1rem;
+}
+
+.trip-price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.current-price {
+  color: #0b5ed7;
+}
+
+.old-price {
+  font-size: 0.9rem;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.book-button {
+  margin-top: auto;
+  padding: 0.6rem 1rem;
+  background-color: #0b5ed7;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.book-button:hover {
+  background-color: #084298;
+}

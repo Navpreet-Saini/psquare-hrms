@@ -1,0 +1,95 @@
+/* Auth forms common CSS */
+.auth-container {
+  width: 400px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(60, 70, 130, 0.09);
+  padding: 36px 32px 32px 32px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.logo-circle {
+  width: 48px;
+  height: 48px;
+  background: #2267db;
+  border-radius: 50%;
+  margin: 0 auto 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon {
+  color: #fff;
+  font-size: 24px;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 0.97rem;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+  border: 1px solid #e0e5ec;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 1rem;
+  background: #fafbfc;
+  margin-bottom: 6px;
+}
+
+.input-hint {
+  color: #9098a4;
+  font-size: 0.84rem;
+  margin-bottom: 4px;
+}
+
+.error {
+  color: #d81b60;
+  font-size: 0.96rem;
+  margin: 6px 0;
+}
+
+.auth-footer {
+  margin-top: 16px;
+  color: #858ca2;
+  font-size: 0.98rem;
+}
+
+.auth-footer a {
+  color: #2267db;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: #2267db;
+  color: #fff;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  padding: 12px 0;
+  font-size: 1rem;
+  margin-top: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.18s;
+}
+
+.btn-primary:hover {
+  background: #154ba2;
+}
